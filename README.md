@@ -60,6 +60,7 @@ Godmode enabled by default
 - Auto Challenge
 - Elemental Sight
 - Custom Time
+- Spawn NPC
 
 ## ESP
 - ESP
